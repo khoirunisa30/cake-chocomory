@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cheesy Pie by Chocomory — Kue Lebaran Kekinian</title>
+  <meta name="description" content="Cheesy Pie by Chocomory — Toko kue Lebaran kekinian milik Deswita. Nastar lumer, kastengel keju, putri salju, parcel hampers, semuanya ada!">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home">
+        <span class="logo">🧁</span>
+        <span>Cheesy Pie <em>by Chocomory</em></span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+      <ul class="nav-menu">
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#testi">Testimoni</a></li>
+        <li><a href="#contact" class="btn btn-sm">Pesan Sekarang</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="home">
+    <!-- HERO with slider -->
+    <section class="hero container">
+      <div class="slider" aria-label="Galeri foto produk">
+        <div class="slides">
+          <img src="assets/slide1.jpg" alt="Nastar lumer edisi Lebaran" class="slide current" />
+          <img src="assets/slide2.jpg" alt="Putri Salju lembut tabur gula halus" class="slide" />
+          <img src="assets/slide3.jpg" alt="Signature Cheesy Pie" class="slide" />
+          <img src="assets/slide4.jpg" alt="Parcel/Hampers Lebaran premium" class="slide" />
+          <img src="assets/slide5.jpg" alt="Kastengel keju wangi" class="slide" />
+          <img src="assets/slide6.jpg" alt="Cookies kurma cokelat" class="slide" />
+        </div>
+        <button class="control prev" aria-label="Sebelumnya">‹</button>
+        <button class="control next" aria-label="Berikutnya">›</button>
+        <div class="dots" role="tablist" aria-label="Slider dots"></div>
+      </div>
+      <div class="hero-copy">
+        <h1 data-sr>Kue Lebaran Kekinian, <span class="accent">Fresh Setiap Hari</span></h1>
+        <p data-sr>Nastar lumer, kastengel super keju, dan Cheesy Pie signature — dibuat dari bahan premium. Siap meriahkan momen Idulfitri kamu.</p>
+        <div class="cta" data-sr>
+          <a href="#menu" class="btn">Lihat Menu</a>
+          <a href="#contact" class="btn btn-ghost">Pesan Sekarang</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU GRID -->
+    <section id="menu" class="section container">
+      <div class="section-head" data-sr>
+        <h2>Menu Favorit</h2>
+        <p>Pilihan best-seller untuk hampers & suguhan keluarga.</p>
+      </div>
+      <div class="grid cards">
+        <article class="card" data-sr>
+          <img src="assets/slide1.jpg" alt="Nastar Lumer" />
+          <div class="card-body">
+            <h3>Nastar Lumer</h3>
+            <p>Isi selai nanas homemade, rasa mewah yang bikin nagih.</p>
+            <div class="price">IDR 85K</div>
+            <button class="btn add-cart" data-item="Nastar Lumer">Tambah</button>
+          </div>
+        </article>
+        <article class="card" data-sr>
+          <img src="assets/slide5.jpg" alt="Kastengel Keju" />
+          <div class="card-body">
+            <h3>Kastengel Keju</h3>
+            <p>Keju premium, renyah wangi — cocok untuk tamu.</p>
+            <div class="price">IDR 95K</div>
+            <button class="btn add-cart" data-item="Kastengel Keju">Tambah</button>
+          </div>
+        </article>
+        <article class="card" data-sr>
+          <img src="assets/slide2.jpg" alt="Putri Salju" />
+          <div class="card-body">
+            <h3>Putri Salju</h3>
+            <p>Lembut dan lumer, taburan gula halusnya pas.</p>
+            <div class="price">IDR 80K</div>
+            <button class="btn add-cart" data-item="Putri Salju">Tambah</button>
+          </div>
+        </article>
+        <article class="card" data-sr>
+          <img src="assets/slide3.jpg" alt="Cheesy Pie Signature" />
+          <div class="card-body">
+            <h3>Cheesy Pie Signature</h3>
+            <p>Pie keju legit dengan sentuhan cokelat khas.</p>
+            <div class="price">IDR 120K</div>
+            <button class="btn add-cart" data-item="Cheesy Pie Signature">Tambah</button>
+          </div>
+        </article>
+      </div>
+      <div class="cart" aria-live="polite" aria-atomic="true">
+        <h4>Keranjang</h4>
+        <ul class="cart-items"></ul>
+        <div class="cart-actions">
+          <button class="btn btn-ghost clear-cart">Bersihkan</button>
+          <a class="btn checkout" href="#contact">Checkout</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container split">
+      <div class="about-copy" data-sr>
+        <h2>Tentang Toko</h2>
+        <p>Hai, aku <strong>Deswita</strong> — pemilik <strong>Cheesy Pie by Chocomory</strong>. Kami mengutamakan bahan premium, proses higienis, dan rasa yang konsisten. Setiap kue dibuat dengan hati untuk momen terbaikmu.</p>
+        <ul class="badges">
+          <li>Halal & Higienis</li>
+          <li>Bahan Premium</li>
+          <li>Fresh Baked</li>
+        </ul>
+      </div>
+      <div class="about-media" data-sr>
+        <div class="glass">
+          <img src="assets/slide4.jpg" alt="Hampers Lebaran Premium" />
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testi" class="section container">
+      <div class="section-head" data-sr>
+        <h2>Apa Kata Mereka</h2>
+        <p>Ulasan jujur dari pelanggan setia.</p>
+      </div>
+      <div class="testi-wrap">
+        <figure class="testi" data-sr>
+          <blockquote>“Nastarnya lumer banget! Manisnya pas. Repeat order tiap tahun.”</blockquote>
+          <figcaption>— Rani, Bogor</figcaption>
+        </figure>
+        <figure class="testi" data-sr>
+          <blockquote>“Cheesy Pie-nya wangi keju, crust-nya rapih. Anak-anak suka!”</blockquote>
+          <figcaption>— Dimas, Depok</figcaption>
+        </figure>
+        <figure class="testi" data-sr>
+          <blockquote>“Kastengel crunchy, nggak seret. Packaging cantik buat hampers.”</blockquote>
+          <figcaption>— Melati, Jakarta</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container split">
+      <div class="contact-copy" data-sr>
+        <h2>Pesan Sekarang</h2>
+        <p>Tinggalkan pesan, atau order cepat lewat WhatsApp.</p>
+        <form class="contact-form" name="cheesy-pie-form" netlify>
+          <input type="hidden" name="form-name" value="cheesy-pie-form" />
+          <label>Nama<input type="text" name="nama" required placeholder="Nama kamu" /></label>
+          <label>Email<input type="email" name="email" required placeholder="email@kamu.com" /></label>
+          <label>Pesanan<textarea name="pesan" rows="5" placeholder="Contoh: 2 Nastar, 1 Kastengel"></textarea></label>
+          <button type="submit" class="btn">Kirim</button>
+          <a class="btn btn-ghost wa" href="https://wa.me/6281234567890?text=Halo%20Cheesy%20Pie%20by%20Chocomory%2C%20saya%20ingin%20pesan" target="_blank" rel="noopener">Chat WhatsApp</a>
+        </form>
+      </div>
+      <div class="map" data-sr>
+        <iframe title="Lokasi Toko" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.0!2d106.816666!3d-6.200000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e4%3A0x0!2sJakarta!5e0!3m2!1sid!2sid!4v1680000000000"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Cheesy Pie by Chocomory · Made with ❤ by Deswita</p>
+      <a href="#home" class="to-top" aria-label="Kembali ke atas">↑</a>
+    </div>
+  </footer>
+</body>
+</html>
